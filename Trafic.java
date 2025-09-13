@@ -8,8 +8,8 @@ public class Trafic extends Frame implements ActionListener, Runnable{
     String select = "";
     public Trafic()
     {
-        setTitle("Trafic lights");
-        setSize(700,700);
+        setTitle("Trafic lights");      
+        setSize(700,700);   
         setLayout(new FlowLayout());
         setVisible(true);
 
